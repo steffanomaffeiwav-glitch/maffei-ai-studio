@@ -240,6 +240,6 @@ export default {
       return env.ASSETS.fetch(request);
     }
 
-    return new Response("Não encontrado", { status: 404 });
+    return env.ASSETS.fetch(request);
   }
 };
